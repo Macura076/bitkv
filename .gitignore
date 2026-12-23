@@ -1,0 +1,7 @@
+*.exe
+*.o
+/bitkv
+/test_bitkv
+/test_sanitize
+*.bkv
+*.compact
